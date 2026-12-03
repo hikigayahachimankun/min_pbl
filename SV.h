@@ -3,9 +3,9 @@
 class SV{
     std::string MSSV;
     std::string HoTen;
-    int diemTB;
+    double diemTB;
     bool statusOOP;
     public:
-        SV(std::string, std::string, int, bool);
+        SV(std::string = NULL, std::string = NULL, double = 0, bool = false);
         ~SV();
 };
