@@ -7,10 +7,12 @@ class NhomPBL{
     protected:
         std::string MaNhom;
         std::string TenDT;
-        DanhSach<std::string> DSMSSV();
+        DanhSach<std::string> DSMSSV;
         public:
-        NhomPBL(std::string = "", std::string = "");
-        ~NhomPBL();
-        virtual std::string getMaNhom();
-        virtual std::string getTenDT();
+            NhomPBL(std::string = "", std::string = "");
+            virtual ~NhomPBL();
+            std::string getMaNhom();
+            std::string getTenDT();
+            virtual bool check(const SV&) = 0;
+            virtual int slotmax() = 0; 
 };

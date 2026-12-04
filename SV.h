@@ -8,4 +8,6 @@ class SV{
     public:
         SV(std::string = NULL, std::string = NULL, double = 0, bool = false);
         ~SV();
+        bool getStatusOOP() const;
+        double getDiemTB() const;
 };

@@ -7,3 +7,9 @@ SV::SV(std::string MSSV, std::string HoTen, double diemTB, bool statusOOP){
     this->statusOOP = statusOOP;
 }
 SV::~SV(){}
+bool SV::getStatusOOP() const{
+    return this->statusOOP;
+}
+double SV::getDiemTB() const{
+    return this->diemTB;
+}

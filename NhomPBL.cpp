@@ -1,6 +1,7 @@
 #include "NhomPBL.h"
 NhomPBL::NhomPBL(std::string MaNhom, std::string TenDT) : MaNhom(MaNhom), TenDT(TenDT){}
-NhomPBL::~NhomPBL(){}
+NhomPBL::~NhomPBL(){
+}
 std::string NhomPBL::getMaNhom(){
     return this->MaNhom;
 }
