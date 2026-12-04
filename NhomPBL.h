@@ -9,7 +9,7 @@ class NhomPBL{
         std::string TenDT;
         DanhSach<std::string> DSMSSV;
         public:
-            NhomPBL(std::string = "", std::string = "");
+            NhomPBL(const std::string& = "", const std::string& = "");
             virtual ~NhomPBL();
             std::string getMaNhom();
             std::string getTenDT();

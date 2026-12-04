@@ -1,5 +1,5 @@
 #include "NhomPBL.h"
-NhomPBL::NhomPBL(std::string MaNhom, std::string TenDT) : MaNhom(MaNhom), TenDT(TenDT){}
+NhomPBL::NhomPBL(const std::string& MaNhom, const std::string& TenDT) : MaNhom(MaNhom), TenDT(TenDT){}
 NhomPBL::~NhomPBL(){
 }
 std::string NhomPBL::getMaNhom(){

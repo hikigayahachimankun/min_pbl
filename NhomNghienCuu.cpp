@@ -1,7 +1,7 @@
 #pragma once
 #include "NhomNghienCuu.h"
 
-NhomNghienCuu::NhomNghienCuu(){}
+NhomNghienCuu::NhomNghienCuu(const std::string& MaNhom, const std::string& TenDT) : NhomPBL(MaNhom, TenDT){}
 NhomNghienCuu::~NhomNghienCuu(){}
 int NhomNghienCuu::slotmax() {
     return 3;

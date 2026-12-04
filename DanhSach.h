@@ -11,6 +11,7 @@ class DanhSach{
         void remove(int k);
         T& operator[](int k);
         const T& operator[](int K) const;
+        const int& size() const;
 };
 template<class T>
 DanhSach<T>::DanhSach() : n(0){
@@ -54,4 +55,8 @@ template<class T>
 const T& DanhSach<T>::operator[](int k) const{
     if(k < 0 || k >= n) throw std::out_of_range("sai chi so");
     return *(p + k);
+}
+template<class T>
+const int& DanhSach<T>::size() const{
+    return this->n;
 }

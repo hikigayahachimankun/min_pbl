@@ -3,7 +3,7 @@
 
 class NhomUngDung : public NhomPBL{
     public:
-        NhomUngDung();
+        NhomUngDung(const std::string& = "", const std::string& = "");
         ~NhomUngDung();
         int slotmax() override;
         bool check(const SV&) override;
